@@ -8,3 +8,5 @@
 .sale-item{display:grid;grid-template-columns:minmax(180px,2fr) 100px 140px;gap:10px;align-items:end;border-bottom:1px solid var(--line);padding:9px 0}.sale-check{display:flex;align-items:center;gap:9px;min-height:44px;color:var(--cream)}.sale-check input{width:20px;height:20px;margin:0;flex:0 0 auto}.sale-check strong{display:block}.sale-check small{display:block;color:var(--muted);font-size:12px}.sale-item input:disabled{opacity:.35}@media(max-width:600px){.sale-item{grid-template-columns:1fr 1fr}.sale-check{grid-column:1/-1}}
 
 .sale-item{display:grid;grid-template-columns:minmax(180px,2fr) 100px 130px auto;gap:8px;align-items:end;border-bottom:1px solid var(--line);padding:8px 0}.sale-item input,.sale-item select{margin:5px 0 6px}.modal-panel #addManualSaleItem{margin-top:10px}@media(max-width:600px){.sale-item{grid-template-columns:1fr 1fr}.sale-product{grid-column:1/-1}.sale-item button{align-self:center}}
+
+.sales-click-row{cursor:pointer}.sales-click-row:hover{background:rgba(197,174,125,.12)}.sales-click-row:focus{outline:2px solid var(--gold);outline-offset:-2px}
